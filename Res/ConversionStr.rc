@@ -1,0 +1,15 @@
+#define TIP_COPY						1010
+#define TIP_EXIT						1009
+#define TIP_CLEAR						1013
+#define TIP_FROM						1003
+#define TIP_TO							1004
+#define TIP_SWAP						1011
+STRINGTABLE DISCARDABLE
+BEGIN
+  TIP_COPY					"Copy The Result To The Clipboard"
+  TIP_EXIT					"Exit This Application"
+  TIP_CLEAR					"Clear The Value And The Result Text"
+  TIP_FROM					"Select The Unit To Convert The Value From"
+  TIP_TO					"Select The Unit To Convert The Value To"
+  TIP_SWAP					"Swap The Selection In The From And To Combo Boxes"
+END

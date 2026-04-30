@@ -1,0 +1,4 @@
+#include "Res/ConversionStr.rc"
+#include "Res/ConversionVer.rc"
+#include "Res/ConversionDlg.rc"
+#include "Res/ConversionRes.rc"
